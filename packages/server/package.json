@@ -5,7 +5,7 @@
   "main": "src/app.ts",
   "scripts": {
     "dev": "cross-env NODE_ENV=development nodemon --watch \"src/**/*.ts\" --exec \"ts-node\" -r tsconfig-paths/register --files src/app.ts",
-    "build": "tsc -p .",
+    "build": "tsc -p tsconfig.build.json",
     "start": "cross-env NODE_ENV=production pm2 start dist/src/app.js --node-args=\"-r ts-node/register/transpile-only -r tsconfig-paths/register\" && pm2 monit",
     "check-types": "tsc --noEmit",
     "lint": "eslint src --fix --ext .ts",

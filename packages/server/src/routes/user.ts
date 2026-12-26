@@ -234,7 +234,13 @@ router.get(
             [Op.gt]: firstDateOfRange,
           },
         },
-        attributes: ['charge', 'subsidy', 'checkTime'],
+        attributes: [
+          'charge',
+          'adjustment',
+          'subsidy',
+          'paymentType',
+          'checkTime',
+        ],
         order: [['createdAt', 'DESC']],
       });
 
